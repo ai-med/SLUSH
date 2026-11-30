@@ -7,10 +7,14 @@ The code and benchmark will be published as soon as the paper is accepted.
 Access the benchmark data: https://zenodo.org/records/24535683
 
 For citing the paper or benchmark use:
+## Citation
+
+If you find this work useful, please cite:
+
 ```bibtex
-@article{lastname2026keyword,
-  title         = {Paper Title},
-  author        = {Lastname, Firstname and Lastname, Firstname and Lastname, Firstname},
+@article{rath2026slush,
+  title         = {{SLUSH}: Spatially Consistent {3D} Lung Shape Reconstruction from Unaligned {2D} Clinical {X-Ray}},
+  author        = {Rath, Martin and Bongratz, Fabian and Wachinger, Christian},
   journal       = {arXiv preprint arXiv:2611.35961},
   year          = {2026},
   eprint        = {2611.35961},
