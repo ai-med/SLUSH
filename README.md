@@ -4,12 +4,11 @@
 
 The code and benchmark will be published as soon as the paper is accepted.
 
-Access the benchmark data: https://zenodo.org/records/24535683
+Access the benchmark data: https://zenodo.org/records/25388517
 
-For citing the paper or benchmark use:
 ## Citation
 
-If you find this work useful, please cite:
+For citing the paper or benchmark use:
 
 ```bibtex
 @article{rath2026slush,
