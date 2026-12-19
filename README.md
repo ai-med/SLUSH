@@ -6,7 +6,8 @@ The code and benchmark will be published as soon as the paper is accepted.
 
 Access the benchmark data: https://zenodo.org/records/25388517
 
-<img width="540" height="304" alt="SLUSH_demo_small" src="https://github.com/user-attachments/assets/e9aad1eb-6970-46e3-9e9c-a2584b625977" />
+
+https://github.com/user-attachments/assets/67f32017-6e60-469f-b985-4121d0db6058
 
 
 ## Citation
